@@ -1,0 +1,737 @@
+{
+  "engine": "R 4.5.3 independent cross-language arithmetic verification (v5.1)",
+  "total": 91,
+  "passed": 91,
+  "failed": 0,
+  "max_abs_diff": 4.440892098501e-16,
+  "checks": [
+    {
+      "estimand": "DPYD_rs115232898_AFR_AF",
+      "python": 0.02055835533157,
+      "r": 0.02055835533157,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "DPYD_rs115232898_AFR_WilsonLo",
+      "python": 0.01956712957092,
+      "r": 0.01956712957092,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "DPYD_rs115232898_AFR_WilsonHi",
+      "python": 0.02159868812402,
+      "r": 0.02159868812402,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "DPYD_rs146356975_AFR_AF",
+      "python": 0.002332586905524,
+      "r": 0.002332586905524,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "DPYD_rs146356975_AFR_WilsonLo",
+      "python": 0.002011946076276,
+      "r": 0.002011946076276,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "DPYD_rs146356975_AFR_WilsonHi",
+      "python": 0.002704189320141,
+      "r": 0.002704189320141,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "CYP2D6_rs59421388_AFR_AF",
+      "python": 0.0876812959126,
+      "r": 0.0876812959126,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "CYP2D6_rs59421388_AFR_WilsonLo",
+      "python": 0.08566923180441,
+      "r": 0.08566923180441,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "CYP2D6_rs59421388_AFR_WilsonHi",
+      "python": 0.08973597830953,
+      "r": 0.08973597830953,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "NUDT15_rs147390019_AMR_AF",
+      "python": 0.01813523560735,
+      "r": 0.01813523560735,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "NUDT15_rs147390019_AMR_WilsonLo",
+      "python": 0.01709557180078,
+      "r": 0.01709557180078,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "NUDT15_rs147390019_AMR_WilsonHi",
+      "python": 0.01923688891741,
+      "r": 0.01923688891741,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_AFR_LegacyGap",
+      "python": 0.8313595819824,
+      "r": 0.8313595819824,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_AFR_AMPTier1ResidualGap",
+      "python": 0.01404006000897,
+      "r": 0.01404006000897,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_AFR_PM_ASle05",
+      "python": 5.621485823617e-05,
+      "r": 5.621485823617e-05,
+      "abs_diff": 6.776263578034e-21,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_NFE_LegacyGap",
+      "python": 0.007690165982838,
+      "r": 0.007690165982838,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_NFE_AMPTier1ResidualGap",
+      "python": 0.007147013304422,
+      "r": 0.007147013304422,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_NFE_PM_ASle05",
+      "python": 0.0003647328094951,
+      "r": 0.0003647328094951,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_SAS_LegacyGap",
+      "python": 0.2364750192538,
+      "r": 0.2364750192538,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_SAS_AMPTier1ResidualGap",
+      "python": 0.04964775517505,
+      "r": 0.04964775517505,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_DPYD_SAS_PM_ASle05",
+      "python": 0.0002636346038561,
+      "r": 0.0002636346038561,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_UGT1A1_EAS_PMGap",
+      "python": 0.8268170929621,
+      "r": 0.8268170929621,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_UGT1A1_EAS_PureWGS_PMGap",
+      "python": 0.8215174848647,
+      "r": 0.8215174848647,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_UGT1A1_NFE_PMGap",
+      "python": 0.00962082744187,
+      "r": 0.00962082744187,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_UGT1A1_NFE_PureWGS_PMGap",
+      "python": 0.01204009519922,
+      "r": 0.01204009519922,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_AFR_VariantGap",
+      "python": 0.2993269311017,
+      "r": 0.2993269311017,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_AFR_CPIC2025PhenoGap",
+      "python": 0.03120376014785,
+      "r": 0.03120376014785,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_EAS_VariantGap",
+      "python": 0.8910185368628,
+      "r": 0.8910185368628,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_EAS_CPIC2025PhenoGap",
+      "python": 0.8815847072736,
+      "r": 0.8815847072736,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_SAS_VariantGap",
+      "python": 0.7862786209695,
+      "r": 0.7862786209695,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_SAS_CPIC2025PhenoGap",
+      "python": 0.7852135777158,
+      "r": 0.7852135777158,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_AMR_VariantGap",
+      "python": 0.5419263543853,
+      "r": 0.5419263543853,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_AMR_CPIC2025PhenoGap",
+      "python": 0.536211971383,
+      "r": 0.536211971383,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_NFE_VariantGap",
+      "python": 0.08520673889072,
+      "r": 0.08520673889072,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_Thiopurine_NFE_CPIC2025PhenoGap",
+      "python": 0.08215676971163,
+      "r": 0.08215676971163,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_AFR_UnadjMarkerGap",
+      "python": 0.844743722636,
+      "r": 0.844743722636,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_AFR_CisAdjMarkerGap",
+      "python": 0.8182999818621,
+      "r": 0.8182999818621,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_EAS_UnadjMarkerGap",
+      "python": 0.9940191031667,
+      "r": 0.9940191031667,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_EAS_CisAdjMarkerGap",
+      "python": 0.9939833805008,
+      "r": 0.9939833805008,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_NFE_UnadjMarkerGap",
+      "python": 0.618427665366,
+      "r": 0.618427665366,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P1_CYP2D6_NFE_CisAdjMarkerGap",
+      "python": 0.4316953823521,
+      "r": 0.4316953823521,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_EMA_Co",
+      "python": 0.4,
+      "r": 0.4,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_EMA_Full21",
+      "python": -0.06584362139918,
+      "r": -0.06584362139918,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_PMDA_Co",
+      "python": 0.2588235294118,
+      "r": 0.2588235294118,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_PMDA_Full21",
+      "python": 0.2409638554217,
+      "r": 0.2409638554217,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_HCSC_Co",
+      "python": 0.6201117318436,
+      "r": 0.6201117318436,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_HCSC_Full21",
+      "python": 0.3614864864865,
+      "r": 0.3614864864865,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_Swissmedic_Co",
+      "python": 0.04545454545455,
+      "r": 0.04545454545455,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_FDA_Swissmedic_Full21",
+      "python": 0.003649635036496,
+      "r": 0.003649635036496,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_PMDA_Co",
+      "python": -0.1428571428571,
+      "r": -0.1428571428571,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_PMDA_Full21",
+      "python": 0.1564482029598,
+      "r": 0.1564482029598,
+      "abs_diff": 3.330669073875e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_HCSC_Co",
+      "python": 0.625,
+      "r": 0.625,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_HCSC_Full21",
+      "python": 0.2101167315175,
+      "r": 0.2101167315175,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_Swissmedic_Co",
+      "python": 0,
+      "r": 0,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_EMA_Swissmedic_Full21",
+      "python": 0.1936560934891,
+      "r": 0.1936560934891,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_PMDA_HCSC_Co",
+      "python": 0.4193548387097,
+      "r": 0.4193548387097,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_PMDA_HCSC_Full21",
+      "python": 0.1352941176471,
+      "r": 0.1352941176471,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_PMDA_Swissmedic_Co",
+      "python": 0,
+      "r": 0,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_PMDA_Swissmedic_Full21",
+      "python": 0.2379032258065,
+      "r": 0.2379032258065,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_HCSC_Swissmedic_Co",
+      "python": 0.1089108910891,
+      "r": 0.1089108910891,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_Kappa_HCSC_Swissmedic_Full21",
+      "python": 0.02325581395349,
+      "r": 0.02325581395349,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_FDA_EMA_Art31_R4",
+      "python": 0.5714285714286,
+      "r": 0.5714285714286,
+      "abs_diff": 2.22044604925e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Prim_FDA_EMA_Art31_R3",
+      "python": 0.4117647058824,
+      "r": 0.4117647058824,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_EMA_Co",
+      "python": 0.5263157894737,
+      "r": 0.5263157894737,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_EMA_Full21",
+      "python": 0.1892901618929,
+      "r": 0.1892901618929,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_PMDA_Co",
+      "python": 0.2588235294118,
+      "r": 0.2588235294118,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_PMDA_Full21",
+      "python": 0.1225626740947,
+      "r": 0.1225626740947,
+      "abs_diff": 4.440892098501e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_HCSC_Co",
+      "python": 0.6497695852535,
+      "r": 0.6497695852535,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_HCSC_Full21",
+      "python": 0.5451263537906,
+      "r": 0.5451263537906,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_Swissmedic_Co",
+      "python": 0.2066666666667,
+      "r": 0.2066666666667,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_FDA_Swissmedic_Full21",
+      "python": 0.2363636363636,
+      "r": 0.2363636363636,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_PMDA_Co",
+      "python": -0.1428571428571,
+      "r": -0.1428571428571,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_PMDA_Full21",
+      "python": 0.1564482029598,
+      "r": 0.1564482029598,
+      "abs_diff": 3.330669073875e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_HCSC_Co",
+      "python": 0.625,
+      "r": 0.625,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_HCSC_Full21",
+      "python": 0.2101167315175,
+      "r": 0.2101167315175,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_Swissmedic_Co",
+      "python": 0,
+      "r": 0,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_EMA_Swissmedic_Full21",
+      "python": 0.1369863013699,
+      "r": 0.1369863013699,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_PMDA_HCSC_Co",
+      "python": 0.4193548387097,
+      "r": 0.4193548387097,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_PMDA_HCSC_Full21",
+      "python": 0.1352941176471,
+      "r": 0.1352941176471,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_PMDA_Swissmedic_Co",
+      "python": -0.05882352941176,
+      "r": -0.05882352941176,
+      "abs_diff": 2.22044604925e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_PMDA_Swissmedic_Full21",
+      "python": 0.3051470588235,
+      "r": 0.3051470588235,
+      "abs_diff": 1.110223024625e-16,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_HCSC_Swissmedic_Co",
+      "python": 0.1612903225806,
+      "r": 0.1612903225806,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_Kappa_HCSC_Swissmedic_Full21",
+      "python": 0.1046511627907,
+      "r": 0.1046511627907,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_FDA_EMA_Art31_R4",
+      "python": 0.6315789473684,
+      "r": 0.6315789473684,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "P2_Unmod_FDA_EMA_Art31_R3",
+      "python": 0.4814814814815,
+      "r": 0.4814814814815,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_PrimaryVariants",
+      "python": 47,
+      "r": 47,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_PerLayerRows",
+      "python": 141,
+      "r": 141,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_MultiverseSpecs",
+      "python": 14,
+      "r": 14,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_ClinPGx_FDA_PrimaryIndexed",
+      "python": 18,
+      "r": 18,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_ClinPGx_Swissmedic_PrimaryIndexed",
+      "python": 16,
+      "r": 16,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    },
+    {
+      "estimand": "Count_ClinPGx_EMA_Indexed",
+      "python": 6,
+      "r": 6,
+      "abs_diff": 0,
+      "tol": 1e-10,
+      "pass": true
+    }
+  ]
+}

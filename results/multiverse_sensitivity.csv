@@ -1,0 +1,15 @@
+id,domain,spec,est,unit
+M01,DPYD AFR Modeled Gap,"Primary (Pooled QC-PASS + WGS HapB3, 21 variants)",83.13595819823576,%
+M02,DPYD AFR Modeled Gap,Exome-Only + c.1236G>A HapB3 Proxy (2 WGS-only fallback),84.35894230950477,%
+M03,DPYD AFR Modeled Gap,Genome-Only WGS (2 exome-only rare variants fallback),82.48708492261827,%
+M04,UGT1A1 EAS PM Gap,Primary (*28/*37 WGS + *6/*27 Pooled),82.68170929620666,%
+M05,UGT1A1 EAS PM Gap,Exome-Only (*28/*6/*27 Exome; *37 WGS fallback),83.7297853566925,%
+M06,UGT1A1 EAS PM Gap,"Pure WGS-Only Same-Cohort (N = 76,215; zero fallback)",82.15174848647446,%
+M07,UGT1A1 EAS PM Gap,*80 (rs887829) LD Proxy for *28 (*37 explicitly excluded),82.7364887611104,%
+M08,Thiopurine EAS Gap,Variant-Carriage (legacy 3-marker TPMT vs 5-TPMT + 4-NUDT15),89.10185368627714,%
+M09,Thiopurine EAS Gap,CPIC 2025 Phenotype-Actionable Primary (incl. NUDT15*4),88.15847072735502,%
+M10,Thiopurine SAS Gap,CPIC 2025 Phenotype-Actionable Primary (incl. NUDT15*4),78.5213577715777,%
+M11,Thiopurine AMR Gap,CPIC 2025 Phenotype-Actionable Primary (incl. NUDT15*4),53.62119713829742,%
+M12,Thiopurine AMR Gap,Sensitivity Excluding NUDT15*4 (legacy 3-NUDT15 catalog),46.34355822299116,%
+M13,Thiopurine EAS Gap,Sensitivity Adding CPIC NUDT15*6 (EAS CPIC AF 1.30%),89.26010170546085,%
+M14,Thiopurine EAS Gap,"Sensitivity Adding NUDT15*8 (rs766023281, Decreased Func.)",88.15858918581544,%

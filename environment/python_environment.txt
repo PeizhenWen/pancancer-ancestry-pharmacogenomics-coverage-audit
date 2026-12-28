@@ -1,0 +1,7 @@
+Python 3.10.20 (scientific runtime dependencies)
+
+lxml==5.4.0
+matplotlib==3.10.8
+numpy==2.2.6
+pandas==2.3.3
+python-docx==1.2.0
