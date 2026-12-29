@@ -22,7 +22,7 @@ from pathlib import Path
 import requests
 
 BASE = Path(__file__).resolve().parents[1]
-RAW = BASE / ("01_raw_data" if (BASE / "01_raw_data").is_dir() else "data")
+RAW = BASE / "data"
 RAW.mkdir(parents=True, exist_ok=True)
 
 SESSION = requests.Session()

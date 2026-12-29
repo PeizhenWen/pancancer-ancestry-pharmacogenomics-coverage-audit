@@ -1,16 +1,16 @@
 {
-  "version": "v5.1",
+  "version": "1.0.0",
   "files": {
-    "code/01_download_public_data.py": "c431b227d31643910a73880c778b9b5762820b75c3de7d3e382f3798481ec8d7",
-    "code/02_analyze_pgx_audit.py": "6e393040d8d2569b08fa78fa5e1aabe41dd724d1f0d3f458d9c44214eee76825",
-    "code/02b_r_crossverify.R": "0247393c623b2a4420c9c63141080e0eadb82ee52938c4ca7550b1ed856f2f64",
-    "code/03_make_figures.py": "a18e8828d4266d697e64e96ff474240383378dbb80fd4e3531107c0dec695fe0",
+    "code/01_download_public_data.py": "ce42af7dc7ed72051bf202b217ee6a9f247bee678b87363500838a1ffb6c89f9",
+    "code/02_analyze_pgx_audit.py": "2dcd1f54ed00875e0deb38c1a2874c0e8e6bd2e90473b9415b417de072993cba",
+    "code/02b_r_crossverify.R": "f6fa1d188d85c6728398c8b4eeedd60ee841e7207be40eb73a865d000fdb38d4",
+    "code/03_make_figures.py": "3a9d78049514486e18f9efda6c760294562a9e20bf3699f446d512846a9adc8a",
     "code/04_reproduce_from_frozen_results.py": "f2333d96d1d881140b7bea97464fd1680235043dc1f940cb67c7892176889cb7",
     "results/clinpgx_21pair_agency_matrix.csv": "42184ec39dc4752b96cf9e4504b2de04908b524d8c31361a186c913ec2daa5ef",
     "results/gnomad_variants_per_layer_qcpass.csv": "7580c0818d2b4eef402eff748956310c04bafe88641c0ed23a71478de6480e93",
     "results/gnomad_variants_qcpass.csv": "767ef96622555d2b7d25455691bdbf091699f3a3fbf258f134f8416be8639379",
-    "results/master_results.json": "32037932f7fc15a60898cf36cc56640ea5cc27bf39c6e902c2deb0c21c2c678a",
+    "results/master_results.json": "3985719845c895ab68869e76672cec5d3f6a6cf6ad1583d934639910d7bfde4d",
     "results/multiverse_sensitivity.csv": "2b810d907a589910482a16f0ffcc1f39c6f78f10fb5b9e84a1c3f5488f7f819f",
-    "results/r_crossverify.json": "251f358227b8c4c83b6a35baa2173df8c1f9e3a40687bd2e8cbfa26888b63d63"
+    "results/r_crossverify.json": "5c4b5346e9c6f36ce7a1cb0cfb4a412deb3ad72962e0c1b0585e252572c8cddf"
   }
 }

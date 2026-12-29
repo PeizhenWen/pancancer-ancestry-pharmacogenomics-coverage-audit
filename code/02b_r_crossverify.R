@@ -20,13 +20,8 @@ if (length(args) >= 1) {
   }
 }
 
-if (dir.exists(file.path(base_dir, "03_results"))) {
-  res_dir <- file.path(base_dir, "03_results")
-  ver_dir <- file.path(base_dir, "06_verification")
-} else {
-  res_dir <- file.path(base_dir, "results")
-  ver_dir <- file.path(base_dir, "environment")
-}
+res_dir <- file.path(base_dir, "results")
+ver_dir <- file.path(base_dir, "environment")
 dir.create(ver_dir, showWarnings = FALSE, recursive = TRUE)
 writeLines(capture.output(sessionInfo()), file.path(ver_dir, "r_session_info.txt"))
 
@@ -180,10 +175,10 @@ add_check("Count_ClinPGx_EMA_Indexed", py$pillar2_regulatory_labeling$primary_sy
 n_pass <- sum(vapply(checks, function(x) x$pass, logical(1)))
 max_d  <- max(vapply(checks, function(x) x$abs_diff, numeric(1)))
 out <- list(
-  engine = "R 4.5.3 independent cross-language arithmetic verification (v5.1)",
+  engine = "R 4.5.3 independent cross-language arithmetic verification (1.0.0)",
   total = length(checks), passed = n_pass, failed = length(checks) - n_pass,
   max_abs_diff = max_d, checks = checks
 )
 write_json(out, file.path(res_dir, "r_crossverify.json"), auto_unbox = TRUE, pretty = TRUE, digits = 12)
-cat(sprintf("R Cross-Verification v5.1: %d/%d PASS (max |diff| = %.2e)\n", n_pass, length(checks), max_d))
+cat(sprintf("R Cross-Verification (1.0.0): %d/%d PASS (max |diff| = %.2e)\n", n_pass, length(checks), max_d))
 if (n_pass != length(checks)) quit(status = 1)

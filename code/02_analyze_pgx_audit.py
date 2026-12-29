@@ -48,17 +48,10 @@ from scipy import stats
 
 def resolve_dirs() -> tuple[Path, Path, Path, Path, Path]:
     script_dir = Path(__file__).resolve().parent
-    parent = script_dir.parent
-    if (parent / "01_raw_data").is_dir():
-        base = parent
-        raw = base / "01_raw_data"
-        res = base / "03_results"
-        ver = base / "06_verification"
-    else:
-        base = parent
-        raw = base / "data"
-        res = base / "results"
-        ver = base / "environment"
+    base = script_dir.parent
+    raw = base / "data"
+    res = base / "results"
+    ver = base / "environment"
     res.mkdir(parents=True, exist_ok=True)
     ver.mkdir(parents=True, exist_ok=True)
     return base, raw, res, ver, script_dir
@@ -1246,7 +1239,7 @@ def main():
     p1_json = {k: v for k, v in p1.items() if k != "per_layer_rows"}
     master = {
         "study": "Cross-Ancestry Oncology Pharmacogenomic Variant Coverage and Multi-Agency Regulatory Knowledgebase Audit",
-        "version": "v5.1",
+        "version": "1.0.0",
         "pillar1_gnomad_calibration": p1_json,
         "pillar2_regulatory_labeling": p2,
         "multiverse_sensitivity": mv,
@@ -1274,7 +1267,7 @@ def main():
         assert r_ver["failed"] == 0, f"R cross-verification failed: {r_ver['failed']}"
 
     print(
-        f"Analysis v5.1 complete: {len(p1['variant_summary'])} primary variants, "
+        f"Analysis 1.0.0 complete: {len(p1['variant_summary'])} primary variants, "
         f"{len(p1['per_layer_rows'])} per-layer rows, {p1['genomic_selection_ledger']['observed_allele_fisher_tests']} Fisher tests."
     )
 

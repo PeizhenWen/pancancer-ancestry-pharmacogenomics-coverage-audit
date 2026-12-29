@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Vector PDF & 300-DPI PNG Generator for Figures 1–3 (v5.1).
+Vector PDF & 300-DPI PNG Generator for Figures 1–3 (1.0.0).
 
 Key visual & statistical standards:
   - TrueType Arial across all text and mathtext (Type 3 = 0)
@@ -11,7 +11,7 @@ Key visual & statistical standards:
   - Fig 1B: 11 observed non-European allele enrichments vs NFE (incl. NUDT15*4 in AMR)
   - Fig 2A: Updated CPIC 2025 thiopurine gaps (incl. NUDT15*4); y-axis ticks strictly 0–100% (no 120% tick!)
   - Fig 2C: Strictly descending by unadjusted marker gap (AMR 62.7% above NFE 61.8%); x-axis ticks 0–100%
-  - Fig 3A: Conditional flags on Swissmedic fluorouracil (‡) and FDA mercaptopurine (§)
+  - Fig 3A: Conditional flags on EMA Article 31 fluorouracil (†), Swissmedic fluorouracil (‡), and FDA mercaptopurine (§)
   - Fig 3B: Dual-coding concordance (Primary systemic pre-treatment vs Unmodified archive) + explicit 0.48 callout
   - Fig 3C: Strictly 0–100% y-axis ticks + primary vs unmodified indexing annotations + openFDA SPL stratification
 """
@@ -53,19 +53,10 @@ plt.rcParams.update({
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 BASE = SCRIPT_DIR.parent
-if (BASE / "03_results").is_dir():
-    RES = BASE / "03_results"
-    FIG_WORK = BASE / "04_figures"
-    ART_ROOT = BASE.parent
-    FIG_SUB = ART_ROOT / "SUBMISSION" / "00_通用母版" / "Figure"
-    FIG_CPT = BASE / "submit_CPT_20261225" / "Figure"
-    OUT_PDF_DIRS = [FIG_SUB, FIG_WORK, FIG_CPT]
-    OUT_PNG_DIRS = [FIG_WORK, BASE / "04_figures_png"]
-else:
-    RES = BASE / "results"
-    FIG_WORK = BASE / "figures"
-    OUT_PDF_DIRS = [FIG_WORK]
-    OUT_PNG_DIRS = [FIG_WORK]
+RES = BASE / "results"
+FIG_WORK = BASE / "figures"
+OUT_PDF_DIRS = [FIG_WORK]
+OUT_PNG_DIRS = [FIG_WORK]
 
 for d in OUT_PDF_DIRS + OUT_PNG_DIRS:
     d.mkdir(parents=True, exist_ok=True)
@@ -107,7 +98,7 @@ def save_fig(fig, name):
     plt.close(fig)
     sz = (OUT_PDF_DIRS[0] / f"{name}.pdf").stat().st_size
     assert sz < 2_500_000, f"{name}.pdf too large: {sz}"
-    print(f"  Saved v5.1 {name}.pdf ({sz:,} B)")
+    print(f"  Saved {name}.pdf ({sz:,} B)")
 
 
 def make_fig1():
@@ -351,7 +342,7 @@ def make_fig3():
     fig = plt.figure(figsize=(12.8, 7.6))
     gs = fig.add_gridspec(2, 2, width_ratios=[1.20, 1.06], height_ratios=[1.12, 1.0], wspace=0.35, hspace=0.58)
 
-    # Panel A: Five-authority matrix explicitly annotating conditional records (‡, §) & EMA Art. 31 (*)
+    # Panel A: Five-authority matrix explicitly annotating conditional records (‡, §) & EMA Art. 31 (†)
     axA = fig.add_subplot(gs[:, 0])
     cmap = ListedColormap(["#EDF2F7", "#CBD5E0", "#90CDF4", "#F6AD55", "#E53E3E", "#742A2A"])
     norm = BoundaryNorm([-1.5, -0.5, 0.5, 1.5, 2.5, 3.5, 4.5], cmap.N)
@@ -362,7 +353,7 @@ def make_fig3():
             v = grid[i, j]
             drug, gene = r["drug"], r["gene"]
             if drug == "fluorouracil" and gene == "DPYD" and ag == "EMA":
-                axA.text(j, i, "N/I*", ha="center", va="center", fontsize=6.6, color=C_RED, fontweight="bold")
+                axA.text(j, i, "N/I†", ha="center", va="center", fontsize=6.6, color=C_RED, fontweight="bold")
             elif drug == "fluorouracil" and gene == "DPYD" and ag == "Swissmedic":
                 axA.text(j, i, "Req‡", ha="center", va="center", fontsize=6.6, color="white", fontweight="bold")
             elif drug == "mercaptopurine" and gene in ("TPMT", "NUDT15") and ag == "FDA":
@@ -394,7 +385,7 @@ def make_fig3():
     axA.legend(handles=leg_patches, frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.045), fontsize=6.4)
     axA.text(
         0.0, -0.145,
-        "*EMA Art. 31 (2020) recommends DPD testing despite ClinPGx N/I.\n"
+        "†EMA Art. 31 (2020) recommends DPD testing despite ClinPGx N/I.\n"
         "Excluded in primary systemic pre-treatment coding: ‡topical/brivudine (PA166184450); §reactive post-myelosuppression (PA166104810).",
         transform=axA.transAxes, fontsize=5.9, color="#4A5568", style="italic", va="top"
     )

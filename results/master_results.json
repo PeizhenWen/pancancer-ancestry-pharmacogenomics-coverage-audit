@@ -1,6 +1,6 @@
 {
   "study": "Cross-Ancestry Oncology Pharmacogenomic Variant Coverage and Multi-Agency Regulatory Knowledgebase Audit",
-  "version": "v5.1",
+  "version": "1.0.0",
   "pillar1_gnomad_calibration": {
     "gnomad_fetched_utc": "2026-12-14T13:36:56Z",
     "qc_pass_audit": {
